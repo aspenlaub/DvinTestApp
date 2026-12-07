@@ -42,6 +42,6 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Dvin" Version="2.0.2690.340" />
+    <PackageReference Include="Dvin" Version="2.0.2693.506" />
   </ItemGroup>
 </Project>
